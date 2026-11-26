@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Widerstandsrechner</string>
+    <string name="hint_click_rings">Klicke auf die Ringe, um den Farbcode einzustellen</string>
+    <string name="current_resistance">Aktueller Widerstandswert: %1$s</string>
+    <string name="ring_digit1">1. Ziffer</string>
+    <string name="ring_digit2">2. Ziffer</string>
+    <string name="ring_digit3">3. Ziffer</string>
+    <string name="ring_multiplier">Multiplikator</string>
+</resources>

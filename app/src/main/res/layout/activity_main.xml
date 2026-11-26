@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textview_hello"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/hint_click_rings"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.06" />
+
+    <TextView
+        android:id="@+id/textview_widerstand"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="@id/textview_hello"
+        app:layout_constraintRight_toRightOf="@id/textview_hello"
+        app:layout_constraintTop_toBottomOf="@id/textview_hello"
+        tools:text="Aktueller Widerstandswert: 0 Ohm" />
+
+    <!-- Anschlussdraht -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:layout_marginHorizontal="4dp"
+        android:background="#000"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Gehäuse -->
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@null"
+        android:src="@drawable/widerstand"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Farbringe: relativ zum Gehäuse positioniert -->
+    <ImageButton
+        android:id="@+id/ring_digit1"
+        style="@style/Ring"
+        android:contentDescription="@string/ring_digit1"
+        app:layout_constraintHorizontal_bias="0.12" />
+
+    <ImageButton
+        android:id="@+id/ring_digit2"
+        style="@style/Ring"
+        android:contentDescription="@string/ring_digit2"
+        app:layout_constraintHorizontal_bias="0.30" />
+
+    <ImageButton
+        android:id="@+id/ring_digit3"
+        style="@style/Ring"
+        android:contentDescription="@string/ring_digit3"
+        app:layout_constraintHorizontal_bias="0.48" />
+
+    <ImageButton
+        android:id="@+id/ring_multiplier"
+        style="@style/Ring"
+        android:contentDescription="@string/ring_multiplier"
+        app:layout_constraintHorizontal_bias="0.66" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
