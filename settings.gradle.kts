@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Widertstandsrechner"
+rootProject.name = "Widerstandsrechner"
 include(":app")
